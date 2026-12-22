@@ -1,0 +1,12 @@
+# Install a matching torch / torchvision pair for your hardware first.
+torch>=2.0,<2.5; python_version == "3.8"
+torchvision>=0.15,<0.20; python_version == "3.8"
+transformers==4.46.3; python_version == "3.8"
+numpy>=1.24,<2; python_version == "3.8"
+torch>=2.6,<3; python_version >= "3.9"
+torchvision>=0.21,<1; python_version >= "3.9"
+transformers==4.53.3; python_version >= "3.9"
+numpy>=1.24,<3; python_version >= "3.9"
+safetensors>=0.4.3
+Pillow>=9.5
+tqdm>=4.65
